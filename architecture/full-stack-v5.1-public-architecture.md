@@ -211,7 +211,7 @@ Diagnosis establishes the current condition.
 
 Prognosis asks what becomes likely if that condition persists and what changes if the governing condition moves.
 
-The reasoning remains probabilistic.
+Full Stack establishes deterministic guardrails around the reasoning process. The reasoning itself remains probabilistic, and compliance with the prescribed controls is not guaranteed.
 
 ### Strategic Adjudication
 
