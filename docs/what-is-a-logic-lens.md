@@ -4,6 +4,8 @@
 
 When I use the term **logic lens**, I mean a predefined, reusable reasoning discipline for examining a problem before AI produces an answer. It does more than tell AI what to write. It governs how evidence is treated, which assumptions are challenged, and what the conclusion needs to survive before it is delivered.
 
+In my reasoning systems, a Logic Lens establishes deterministic guardrails for probabilistic reasoning. The discipline is predefined. The answer is not.
+
 > **A prompt is an instruction surface. A logic lens is the reusable reasoning discipline that can be invoked through it.**
 
 A prompt can contain or invoke a logic lens. Detailed instructions alone do not make the prompt a logic lens.

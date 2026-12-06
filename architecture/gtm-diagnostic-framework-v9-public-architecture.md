@@ -32,6 +32,8 @@ The core operating thesis remains
 
 > **Diagnosis without execution is observation. Execution without diagnosis is guessing.**
 
+When applied with AI, the GTM Diagnostic Framework provides deterministic guardrails for commercial reasoning. It defines the evidence requirements and decision conditions without prescribing the diagnosis or intervention in advance.
+
 ## What Changed in v9
 
 v8 established the **governing constraint** as the intellectual center of the GTM framework.

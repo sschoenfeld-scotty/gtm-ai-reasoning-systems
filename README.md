@@ -1,4 +1,4 @@
-# Human-Directed AI Reasoning Harness for Consequential Judgment
+# Human-Directed AI Reasoning Systems | Deterministic Guardrails for Consequential Judgment
 
 *How I use AI to make executive and GTM reasoning more inspectable, evidence-disciplined, and harder to fool.*
 
@@ -21,6 +21,8 @@ I started building systems to slow the wrong jump, not the whole reasoning proce
 When I publish or deliver an artifact, I remain accountable for the diagnosis, recommendations, conclusions, and judgment I stand behind. AI participates in the reasoning and helps me process more evidence, challenge assumptions, test alternative explanations, and turn the work into a usable artifact. I do not ask AI what is wrong, accept its answer, and put my name on it.
 
 In GTM work, the GTM Diagnostic Framework governs the commercial diagnosis. Full Stack pressure-tests the reasoning, challenges assumptions, and tries to break the conclusion before I rely on it. I decide what matters, what I believe is supported, what remains uncertain, and what action I am willing to stand behind.
+
+Full Stack and the GTM Diagnostic Framework provide deterministic guardrails for probabilistic AI reasoning. They define what the model must examine before I trust its conclusions, without predetermining the answer.
 
 The governing idea remains simple.
 
@@ -430,6 +432,8 @@ This repository is intended to prove that a real reasoning architecture, develop
 The public material exposes the problem, architecture, design principles, evolution, applications, evidence, failures, and limits.
 
 The private material retains detailed operating instructions, execution logic, internal tests, decision rules, operating prompts, complete question libraries, commercial implementation methods, and other implementation-level material used to run the systems.
+
+The public architecture explains the purpose and design of the deterministic guardrails. Their detailed specification and execution procedures remain private.
 
 That boundary is deliberate.
 

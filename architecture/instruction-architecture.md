@@ -22,6 +22,8 @@ The reasoning method and the environment in which it is used have different resp
 
 This table describes intended responsibilities. It is not an instruction-precedence ladder. Host rules and tool permissions constrain the whole arrangement.
 
+Full Stack and GTM specify deterministic guardrails within their respective reasoning methods. The instruction environment supports their application but does not guarantee runtime enforcement.
+
 Personal writing preferences can be replaced without changing a method. Evidence requirements cannot be replaced by a preference for a more confident answer. Editorial choices belong after substantive reasoning and must preserve its qualifications. Publication requires its own authorized scope.
 
 ## Source authority does not establish runtime priority
