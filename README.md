@@ -2,6 +2,10 @@
 
 *How I use AI to make executive and GTM reasoning more inspectable, evidence-disciplined, and harder to fool.*
 
+**For GTM executives and commercial partners**
+
+[Start with the GTM Executive Overview](docs/gtm-executive-overview.md).
+
 ## In 60 Seconds
 
 I am an enterprise GTM executive who uses AI as a reasoning and decision-support tool, not as a substitute for my judgment.
