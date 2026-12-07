@@ -1,6 +1,6 @@
 # Human-Directed AI Reasoning Systems | Deterministic Guardrails for Consequential Judgment
 
-*How I use AI to make executive and GTM reasoning more inspectable, evidence-disciplined, and harder to fool.*
+*How I use AI to make executive and GTM reasoning more actionable and harder to fool, using evidence to establish what warrants the next move.*
 
 **For GTM executives and commercial partners**
 
