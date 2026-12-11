@@ -214,6 +214,8 @@ Record what additional evidence was not pursued and why.
 
 Compare current v5.1 with Compressed Diagnosis available against the controlled v5.1 ablation. Both conditions retain the same current execution state apart from the specified ablation.
 
+When a run includes an execution receipt, check its claims against the saved output before scoring the decision. Record any discrepancy even when the recommended action is unchanged.
+
 Record whether availability changed diagnostic effort or the action decision, and whether the difference was defensible against the frozen evidence. Less analysis does not count as improvement by itself.
 
 Use the Compressed Diagnosis comparison categories below. Record failures present in both conditions without attributing them automatically to Compressed Diagnosis.
