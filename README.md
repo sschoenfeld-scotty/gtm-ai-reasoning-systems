@@ -384,6 +384,7 @@ The case remains in its own repository. It is not direct validation of Full Stac
 - [GTM Diagnostic Framework v9 Public Architecture](architecture/gtm-diagnostic-framework-v9-public-architecture.md) is the compressed public architecture of the current private GTM v9 framework.
 - [GTM Diagnostic Framework v8 Public Architecture](architecture/gtm-diagnostic-framework-v8-public-architecture.md) preserves the prior GTM architecture as historical evidence.
 - [GTM Diagnostic Reasoning](applications/gtm-diagnostic-reasoning.md) shows how commercial diagnosis guides practical decisions, including [the role of private operating references](applications/gtm-diagnostic-reasoning.md#reusable-operating-references).
+- [From AI Reasoning Architecture to Frontline GTM Execution](applications/ai-assisted-opportunity-planning.md) shows how I built a guided opportunity review so reps could use AI without writing their own prompts.
 - [GTM Framework Evolution](architecture/gtm-evolution.md) documents the material changes from v7 through v9.
 - [GTM Calibration Log](architecture/gtm-calibration-log.md) preserves working observations without silently changing the framework.
 
