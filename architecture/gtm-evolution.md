@@ -311,7 +311,7 @@ The public principle is
 
 ## 10. Commercial System Coherence Became Explicit
 
-A current field application exposed a gap in how v9 described the Revenue Operating System.
+Field experience exposed a gap in how v9 described the Revenue Operating System.
 
 The framework already treated GTM as a connected system and already included feedback loops, evidence re-entry, manager inspection, and installed operating discipline.
 
@@ -333,7 +333,7 @@ Its field-calibration question is whether explicit coherence inspection identifi
 
 ## 11. Operating Continuity Became Explicit
 
-Field calibration during a current GTM engagement exposed a second installation problem adjacent to Commercial System Coherence.
+Field experience raised a second question. What happens to the evidence when work changes hands?
 
 A commercial system can be internally coherent and still lose truth as work moves across records, operating guidance, teams, or changes in buying state.
 
@@ -423,9 +423,7 @@ This refinement does not add a new lens, engagement phase, or reasoning spine. I
 
 ## 15. Management Activity and Management Discipline Were Separated
 
-A later field-derived review exposed a management condition that current v9 could already reason through but did not state directly enough.
-
-An organization can generate a high volume of manager interaction, process, inspection, and corrective activity while still lacking coherent management discipline.
+A review of v9 asked how to tell whether a manager’s involvement helped a rep make a better decision. Counting reviews alone couldn’t answer that question.
 
 v9 already included Manager Inspection Maturity, Execution Cascade Integrity, Change Absorption, Commercial System Coherence, Behavioral Inference, and installed operating discipline.
 

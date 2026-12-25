@@ -26,11 +26,7 @@ The same working thread then self-audited the instruction architecture and treat
 
 A separate thread later received the consolidated Google document and reviewed the completed instruction architecture.
 
-It identified this ColorTokens sentence as conflicting with the account-level rule.
-
-> Identify broadly. Prioritize narrowly. Remediate sequentially.
-
-The original thread had preserved that language because it was already functioning as an engagement principle. The self-audit focused more heavily on stale framework versions, duplication, character limits, and preservation of project-specific operating logic.
+The reviewer spotted a project instruction that used the very pattern the account rules prohibited. The first review had kept the wording because it captured an operating principle. It missed the conflict with the writing rule.
 
 The fresh-context review reopened the finished artifact rather than inheriting the same local reasoning path.
 
@@ -44,7 +40,7 @@ The findings should not be treated as equivalent.
 
 ### Hard-rule miss
 
-The ColorTokens three-beat construction directly conflicted with the account-level no-triplet release condition.
+The project instruction broke an explicit writing rule.
 
 That was an execution failure in the first review process.
 
@@ -166,7 +162,7 @@ The question is whether it identifies a valid material issue that the first revi
 
 No canonical GTM change is warranted.
 
-The ColorTokens correction concerned instruction architecture rather than a missing GTM diagnostic capability.
+The correction addressed how the instructions fit together. It exposed no gap in the GTM diagnosis.
 
 ### Behavioral Inference Engine
 
