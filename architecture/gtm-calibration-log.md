@@ -39,7 +39,7 @@ There are no dot releases. Material changes accumulate until they justify a new 
 September 2026
 
 **Source context**  
-A current GTM project exposed a practical gap in the canonical v9 Revenue Operating System.
+Field experience raised a question about how v9 described the Revenue Operating System.
 
 The framework already treated GTM as a connected system. It already included dependencies, reinforcing loops, evidence re-entry, manager inspection, coaching, and installed operating discipline.
 
@@ -85,7 +85,7 @@ This question should now be tested through live use. Results may strengthen, nar
 September 2026
 
 **Source context**  
-A current GTM engagement and external operating-architecture comparison exposed a practical installation gap in canonical v9.
+Field experience and a comparison with an external operating model exposed a gap in how v9 addressed implementation.
 
 The framework already contained Commercial System Coherence, authoritative-source logic, handoff inspection, pipeline hygiene, evidence re-entry, and installed operating discipline.
 
@@ -334,7 +334,7 @@ Neither change establishes that hidden psychological mechanisms are causing a sp
 September 2026
 
 **Source context**  
-Longitudinal operator observation across multiple enterprise sales environments, sharpened by a current advisory engagement and structured adversarial pressure testing, exposed a connected-variable gap in canonical v9.
+Observations across enterprise sales teams, including advisory work, raised a question about how available opportunities affect sales decisions.
 
 The framework already treated pipeline health, seller judgment, manager behavior, scarce resources, reinforcing loops, and constraint migration as connected parts of the GTM system.
 
@@ -374,7 +374,7 @@ No new lens, Truth layer, forecast category, or mandatory workload limit was add
 
 ### Evidence status
 
-The refinement is grounded in repeated operator observation and a current field example, then pressure-tested through hypothetical counterexamples designed to challenge the causal logic.
+Repeated field observations prompted the refinement. Hypothetical counterexamples tested where the explanation might break down.
 
 The pressure tests strengthened causal coherence and exposed a boundary around overload. They are not empirical validation.
 
@@ -499,9 +499,7 @@ Whether explicit transfer-learning language improves retrieval of prior learning
 September 2026
 
 **Source context**  
-A live GTM engagement surfaced an apparent management paradox.
-
-Sellers could experience a high volume of management interventions while leadership simultaneously experienced weak accountability and inconsistent execution.
+Field experience raised a question. How do we tell whether a manager follows up on what a deal review uncovers?
 
 Review against current v9 showed substantial existing coverage through Manager Inspection Maturity, Execution Cascade Integrity, Commercial System Coherence, Change Absorption, Behavioral Inference, and Install. What remained less explicit was the distinction between management activity and management discipline.
 
@@ -533,7 +531,7 @@ It does not create a new lens, management methodology, engagement phase, or anti
 
 ### Evidence status
 
-The distinction is grounded in engagement-derived observation and an architecture sufficiency review against current v9.
+This clarification draws on field observation and a review of what v9 already covered.
 
 That evidence supports a bounded canonical clarification. It does not establish that high management activity is generally harmful or that seller resistance is caused by management fragmentation.
 
