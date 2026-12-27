@@ -3,13 +3,13 @@
 *How I apply evidence discipline, causal diagnosis, and dynamic dependency reasoning to consequential GTM decisions*
 
 > Public application note  
-> Derived from GTM Diagnostic Framework v9, the current private canonical field-test framework
+> Based on GTM Diagnostic Framework v9.1 | In field testing
 
 ## Status and Scope
 
 This document is a **public abstraction** of how I approach GTM diagnosis.
 
-The canonical source is **GTM Diagnostic Framework v9**, a private commercial framework and field-test architecture.
+The current source is the private **GTM Diagnostic Framework v9.1**.
 
 This public note does not publish the complete v9 blueprint, diagnostic question library, detailed opportunity rules, engagement methodology, operating templates, commercial tactics, or implementation rules.
 
@@ -316,9 +316,9 @@ I also inspect whether the buyer and seller are categorizing the solution the sa
 
 Commercial friction is often flattened into a price problem.
 
-v9 makes a cleaner diagnostic distinction among price, duration, total contract value, renewal economics, and buyer optionality.
+I look at what changed in the proposed purchase before deciding whether price is the obstacle. A shorter term or a smaller order can change the economics for both sides.
 
-These variables interact without being interchangeable.
+**Illustrative example.** A business sponsor and a technical lead want to compare two editions of a platform. Procurement has yet to confirm how much it will buy. If my team adds a lower-volume offer, we’ve introduced another decision. The buyer can now compare a smaller purchase with the original one, even though the question was which features were worth paying for.
 
 A buyer may accept the product value and still resist a long commitment because the buyer values flexibility.
 
@@ -532,13 +532,13 @@ It means applying enough reasoning friction to improve the decision without turn
 
 ## Current Evidence and Limits
 
-GTM Diagnostic Framework v9 is the current canonical **field-test architecture**.
+GTM Diagnostic Framework v9.1 is the current release in field testing.
 
 It reflects direct operating experience, live framework calibration, development from v8, a full Full Stack v5 review, and a separate self-audit.
 
 That is not the same as formal validation.
 
-The framework should continue to be challenged through live application, evidence capture, calibration, and major-version discipline.
+I use [field calibration](../architecture/gtm-calibration-log.md) to check whether a change improves a decision in a live deal.
 
 Several current observations remain explicitly classified as field hypotheses rather than universal truths.
 
