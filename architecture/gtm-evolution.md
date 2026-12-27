@@ -1,9 +1,10 @@
 # Evolution of the GTM Diagnostic Framework
 
-*The documented design changes that moved the framework from v7 through v8 to the current v9 field-test architecture*
+*The development of the GTM Diagnostic Framework from v7 through v9.1*
 
-> Public evolution history | September 2026  
-> Current canonical source is the private GTM Diagnostic Framework v9 Blueprint
+> Public evolution history | Updated December 27, 2026
+>
+> Current source | GTM Diagnostic Framework v9.1
 
 ## Status and Scope
 
@@ -21,17 +22,17 @@ A version number should represent a meaningful change in how the system reasons,
 
 ## Version Discipline
 
-The framework does not use dot releases.
+A point release records approved refinements that materially improve how operators reach or revisit decisions within the existing architecture.
 
-Wording improvements, clearer examples, presentation changes, isolated observations, and client-specific adaptations do not create new numbered versions.
+Changes to wording or examples alone stay within the current release.
 
-Material changes accumulate until the reasoning architecture has changed enough to justify a new major version.
+A major version requires a material change in how the framework reasons. The prior version stays available for historical comparisons.
 
 A useful observation can be preserved without becoming architecture.
 
 A hypothesis can remain a hypothesis.
 
-A prior version remains part of the evidence trail after a new version becomes canonical.
+On December 26, 2026, v9.1 consolidated earlier refinements and established a baseline for future comparisons. The prior v9 blueprint was preserved.
 
 ## Documented Shift From v7 to v8
 
@@ -503,6 +504,16 @@ The change belongs inside Design and Install rather than becoming another GTM le
 
 Its field-calibration question is whether explicitly inspecting this translation improves decisions and avoids importing unneeded structure or losing essential operating controls in real engagements.
 
+## 20. Volume pricing and negotiation
+
+The pricing review started with a familiar problem. A buyer asks for a price at one volume and later wants the same rate on a smaller order. The first analysis put too much weight on correcting the forecast after the order changed.
+
+I moved the review earlier. What did the seller put in the proposal that the buyer never asked for? An offer can protect the price at every volume and still encourage the buyer to consider a smaller purchase.
+
+On December 27, 2026, this check became explicit in Section 9 of v9.1. The existing stakeholder analysis still applies. A sponsor can favor a solution while procurement seeks different terms.
+
+[Calibration entry 015](gtm-calibration-log.md#canonical-refinement-015) records the comparison and its limits.
+
 ## What v9 Deliberately Preserves
 
 v9 does not replace the core framework architecture.
@@ -525,7 +536,7 @@ The major version exists because the reasoning across those components changed m
 
 ## Evidence and Limits
 
-GTM Diagnostic Framework v9 is the current canonical **field-test architecture**.
+GTM Diagnostic Framework v9.1 is the current release in field testing.
 
 The architecture was developed from the v8 framework, live GTM application, accumulated calibration, a full Full Stack v5 review, and a separate self-audit.
 
@@ -546,7 +557,7 @@ Several ideas remain explicitly separated as field hypotheses, including
 - whether explicit Field Enablement Translation inspection reveals execution friction that content-quality and field-usability checks would otherwise miss
 - whether explicit Executive Commitment and Mandate Alignment inspection exposes unsupported growth commitments or execution-authority gaps that existing mechanisms would otherwise miss or reach later
 
-The correct next step is continued field use and calibration, not a dot release.
+The volume pricing refinement stays within v9.1. Its effect on live negotiations remains an open question.
 
 ## What Would Trigger v10
 
