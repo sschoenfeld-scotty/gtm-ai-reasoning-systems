@@ -53,6 +53,18 @@ The AI was reviewing its own work after I challenged the process. An ordinary se
 
 The review changed the task. Both frameworks stayed as they were.
 
+## Post-publication addendum | December 26, 2026
+
+The AI confirmed that [this case had been merged](https://github.com/sschoenfeld-scotty/gtm-ai-reasoning-systems/pull/73) and verified the published version on GitHub. In the same report, its confidence audit said “Ready to publish.”
+
+I asked why. The AI initially called it a reporting error. My next question was whether the framework itself left room for that mistake.
+
+Full Stack v5.1 gave the AI a way to rate the work but left open how to report an action it had already completed. “Is this good enough to publish?” and “Did it get published?” require different evidence.
+
+I approved a clarification to the Full Stack v5.1 Operating Manual and Execution Prompt. The confidence rating still assesses the work. The closing status now has to say what the AI verified and what, if anything, remains open.
+
+The AI verified both edits. GTM stayed as it was. I don't yet know how consistently the AI will follow the revised guidance.
+
 ## January 2027 follow-up
 
 For the first qualifying signal, I'll check the original call against the evidence available at the time. I'll record whether the proposal would have changed the action or its timing, even if the answer is no.
