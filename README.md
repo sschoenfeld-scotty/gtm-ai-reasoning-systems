@@ -32,7 +32,7 @@ The governing idea remains simple.
 
 > **Better decisions come from better diagnosis.**
 
-The current body of work includes **Full Stack v5.1**, the **GTM Diagnostic Framework v9**, structured evaluation work, reconstructed test cases, and research and calibration threads that remain deliberately unfinished. The Full Stack v5.1 Evaluation Plan now defines the specific evaluation path for Compressed Diagnosis and current execution-regression checks, while the existing v5 plan remains scoped to v5 capabilities.
+The current body of work includes **Full Stack v5.1**, the **GTM Diagnostic Framework v9.1**, structured evaluation work, reconstructed test cases, and research and calibration threads that remain deliberately unfinished. The Full Stack v5.1 Evaluation Plan now defines the specific evaluation path for Compressed Diagnosis and current execution-regression checks, while the existing v5 plan remains scoped to v5 capabilities.
 
 This is not a software codebase or a prompt library.
 
@@ -50,7 +50,7 @@ A prompt can contain or invoke a logic lens. Detailed instructions alone do not 
 
 **A logic lens can be specialized without being industry-specific.**
 
-Full Stack v5.1 provides broad reasoning discipline. The GTM Diagnostic Framework v9 is a separate system specialized around a **horizontal operating domain**. Go-to-market exists across industries, so the framework is organized around commercial decisions rather than one industry vertical.
+Full Stack v5.1 provides general reasoning discipline. GTM Diagnostic Framework v9.1 specializes in a **horizontal operating domain**. Commercial decisions recur across industries.
 
 GTM's specialization is in the reasoning, not just the subject matter. It makes the dependencies inside a revenue system explicit and requires the diagnosis to change when those dependencies change. Industry requirements and company-specific evidence still shape how that reasoning is applied without automatically requiring a separate lens.
 
@@ -150,9 +150,9 @@ Decision Trace Integrity adds a complementary discipline.
 
 > **Reality should be able to change the model without rewriting what the model believed before reality arrived.**
 
-## GTM Diagnostic Framework v9
+## GTM Diagnostic Framework v9.1
 
-GTM Diagnostic Framework v9 is a separate applied system for diagnosing governing commercial constraints and installing operating discipline.
+I use GTM Diagnostic Framework v9.1 to diagnose constraints on revenue and decide where to intervene.
 
 v8 established the governing constraint as the intellectual center of the GTM framework.
 
@@ -190,7 +190,7 @@ The six-lens GTM architecture remains intact.
 
 The framework is still diagnostic rather than a generic sales methodology.
 
-The private implementation is substantially deeper than the public architecture.
+A customer asks to compare two platform options. The seller also offers a smaller purchase the customer never requested. [One change in v9.1](architecture/gtm-calibration-log.md#canonical-refinement-015) asks how the seller’s own offer can change the negotiation.
 
 ## A GTM Example of Connected Reasoning
 
@@ -232,7 +232,7 @@ The application lens has undergone structured scenario testing. The interview le
 | **Full Stack v5.1** | Core reasoning harness for diagnosis and strategic decision support | Current canonical framework. Compressed Diagnosis requires v5.1-specific evaluation |
 | **Full Stack v5** | Prior Full Stack version that introduced Strategic Adjudication and accumulated the current v5 refinements | Historical architecture preserved with its own evidence boundary |
 | **Full Stack v4** | Prior major version that made the diagnostic architecture and recursive evidence loop explicit | Historical canonical version preserved for evidence and version history |
-| **GTM Diagnostic Framework v9** | Horizontal operating-domain reasoning system for diagnosing commercial constraints and designing operating interventions | Current canonical GTM architecture. Field-test, not formally validated |
+| **GTM Diagnostic Framework v9.1** | Diagnoses commercial constraints and guides operating decisions | Current release, in field testing. No formal validation |
 | **GTM Diagnostic Framework v8** | Prior GTM version that established the governing constraint as the intellectual center | Historical prior version preserved in the public evidence trail |
 | **Career Reasoning System** | Two specialized candidate-side reasoning lenses with shared role-representation infrastructure | Current architecture. Application scenario testing and interview design and desk tests. Live interview usability and measured retrieval validation remain open. Not formally validated |
 | **Full Stack v5.1 Evaluation Plan** | Public plan for testing Compressed Diagnosis and current v5.1 execution behavior without relabeling earlier evidence | Work in progress |
@@ -264,7 +264,7 @@ For a related applied operating project, see [Related Applied Project](#related-
 
 **Optional deeper inspection**
 
-The current public architectures are [Full Stack v5.1](architecture/full-stack-v5.1-public-architecture.md) and [GTM Diagnostic Framework v9](architecture/gtm-diagnostic-framework-v9-public-architecture.md). [Human Pattern 1](architecture/human-pattern-1.md) shows how the current Full Stack architecture handles human behavior, structural pressure, and motive uncertainty. [Full Stack Evolution](architecture/evolution.md) and [GTM Framework Evolution](architecture/gtm-evolution.md) explain why the systems changed.
+The current public architectures are [Full Stack v5.1](architecture/full-stack-v5.1-public-architecture.md) and [GTM Diagnostic Framework v9.1](architecture/gtm-diagnostic-framework-v9-public-architecture.md). [Human Pattern 1](architecture/human-pattern-1.md) shows how the current Full Stack architecture handles human behavior, structural pressure, and motive uncertainty. [Full Stack Evolution](architecture/evolution.md) and [GTM Framework Evolution](architecture/gtm-evolution.md) explain why the systems changed.
 
 The [Full Stack v5.1 Evaluation Plan](evaluation/full-stack-v5.1-evaluation-plan.md) defines the current evaluation work for Compressed Diagnosis. The historical [Full Stack v5 Evaluation Plan](evaluation/full-stack-v5-evaluation-plan.md) remains scoped to v5 capabilities. The [GTM Calibration Log](architecture/gtm-calibration-log.md) records working observations alongside approved refinements. The repository map below retains the historical architectures.
 
@@ -351,9 +351,9 @@ The [Independent Review Protocol v1](evaluation/independent-review-protocol.md) 
 
 The [Full Stack v5.1 Evaluation Plan](evaluation/full-stack-v5.1-evaluation-plan.md) defines the current evaluation plan for Compressed Diagnosis. The historical [Full Stack v5 Evaluation Plan](evaluation/full-stack-v5-evaluation-plan.md) defines prospective tests of the preserved v5 architecture. Earlier results retain their original source attribution and do not silently validate Compressed Diagnosis.
 
-The [GTM Diagnostic Reasoning](applications/gtm-diagnostic-reasoning.md), [GTM Diagnostic Framework v9 Public Architecture](architecture/gtm-diagnostic-framework-v9-public-architecture.md), and [GTM Framework Evolution](architecture/gtm-evolution.md) are derived from the private GTM Diagnostic Framework v9.
+The [GTM application](applications/gtm-diagnostic-reasoning.md), [public architecture](architecture/gtm-diagnostic-framework-v9-public-architecture.md) and [evolution history](architecture/gtm-evolution.md) describe the private GTM Diagnostic Framework v9.1.
 
-GTM v9 is canonical in the sense that it is the current operating architecture. It remains a field-test framework rather than a formally validated methodology.
+The current release is in field testing. Its effectiveness hasn’t been formally validated.
 
 Several commercial observations inside the private framework remain explicitly classified as field hypotheses rather than universal truths.
 
@@ -381,11 +381,11 @@ The case remains in its own repository. It is not direct validation of Full Stac
 
 ### GTM application
 
-- [GTM Diagnostic Framework v9 Public Architecture](architecture/gtm-diagnostic-framework-v9-public-architecture.md) is the compressed public architecture of the current private GTM v9 framework.
+- [GTM Diagnostic Framework v9.1 Public Architecture](architecture/gtm-diagnostic-framework-v9-public-architecture.md) explains how the current framework works.
 - [GTM Diagnostic Framework v8 Public Architecture](architecture/gtm-diagnostic-framework-v8-public-architecture.md) preserves the prior GTM architecture as historical evidence.
 - [GTM Diagnostic Reasoning](applications/gtm-diagnostic-reasoning.md) shows how commercial diagnosis guides practical decisions, including [the role of private operating references](applications/gtm-diagnostic-reasoning.md#reusable-operating-references).
 - [From AI Reasoning Architecture to Frontline GTM Execution](applications/ai-assisted-opportunity-planning.md) shows how I built a guided opportunity review so reps could use AI without writing their own prompts.
-- [GTM Framework Evolution](architecture/gtm-evolution.md) documents the material changes from v7 through v9.
+- [GTM Framework Evolution](architecture/gtm-evolution.md) documents the material changes from v7 through v9.1.
 - [GTM Calibration Log](architecture/gtm-calibration-log.md) preserves working observations without silently changing the framework.
 
 ### Career application and interview
@@ -454,15 +454,15 @@ See [Rights and Reuse](RIGHTS.md) for the repository's reuse terms.
 
 For Full Stack v5.1, the next major work is evidence about Compressed Diagnosis and continued evaluation of the retained v5 capabilities rather than another version number.
 
-For GTM v9, the next work is field calibration.
+For GTM v9.1, the next work is field calibration.
 
 The highest-value questions include whether dynamic dependency reasoning improves diagnosis across unrelated cases, whether constraint migration can be observed reliably enough to improve decisions, whether explicit commercial-system coherence inspection reveals execution failures that component-by-component inspection misses, whether Operating Continuity exposes failures that coherence inspection alone does not surface, and whether the current reasoning refinements improve diagnosis without adding false skepticism or unnecessary analytical friction.
 
 That calibration now includes Anchoring resistance, Evidence dependency, the expanded Behavioral inference guardrail, and Reconsideration boundaries.
 
-Future material changes should accumulate until they justify another numbered version.
+For volume pricing, I want to know whether the review changes an offer before the customer sees it and what the customer subsequently buys.
 
-No dot releases are planned for the GTM framework.
+The [version policy](architecture/gtm-evolution.md#version-discipline) explains when a change warrants a point release or a new major version.
 
 ## About Scott Schoenfeld
 
