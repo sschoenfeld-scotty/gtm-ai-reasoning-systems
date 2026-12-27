@@ -2,12 +2,13 @@
 
 *Working observations that may inform future framework evolution without silently changing the canonical framework*
 
-> Public calibration record | September 2026  
-> Canonical source is the private GTM Diagnostic Framework v9 Blueprint
+> Public calibration record | Updated December 27, 2026
+>
+> Current source | GTM Diagnostic Framework v9.1
 
 ## Purpose
 
-GTM Diagnostic Framework v9 is the current canonical field-test architecture.
+GTM Diagnostic Framework v9.1 is the current release in field testing.
 
 This log preserves working observations alongside approved canonical refinements.
 
@@ -27,9 +28,9 @@ v9 promoted only the changes that survived framework drafting, a full Full Stack
 
 Several commercially useful observations remain explicitly classified as field hypotheses inside the private v9 framework rather than universal rules.
 
-Future calibration entries should therefore test v9 rather than silently extending it.
+Each entry retains the version in use at the time of the decision.
 
-There are no dot releases. Material changes accumulate until they justify a new numbered version.
+The [version policy](gtm-evolution.md#version-discipline) now allows point releases within the existing architecture. The December 27 refinement stays within v9.1.
 
 ## Canonical Refinement 001
 
@@ -734,6 +735,34 @@ The private master contents and client-specific implementation remain outside th
 ### Field calibration question
 
 Does making operating-design derivation explicit prevent material controls from being lost, or irrelevant structures from being carried forward, when reusable guidance is adapted to live GTM work? Does that inspection change an actual operating decision without introducing unnecessary process?
+
+## Canonical Refinement 015
+
+### Volume pricing and negotiation
+
+**December 27, 2026 | Approved within GTM v9.1**
+
+### What prompted the change
+
+I’ve repeatedly seen customers negotiate a unit price on a large purchase and then ask for that price on a much smaller order. The seller can open that negotiation before the customer even asks.
+
+A business or technical sponsor can be a strong advocate for our product. Procurement may still have a savings target. I need evidence from whoever controls the purchase before I assume agreement on volume.
+
+### What changed
+
+Section 9 now makes the seller’s proposal part of the review before the buyer sees a price. The proposed quantity can set expectations on both sides even while the purchase commitment remains open.
+
+### What we tested
+
+Two AI reviewers worked separately on the same 17 fictional cases. One used the existing v9.1 text. The other used v9.1 with the proposed addition. The reviewer who compared the answers knew the proposed change. The cases included six earlier regression scenarios and eleven pricing and purchasing scenarios.
+
+Both reviewers kept the requested product comparison intact when the seller proposed extra volumes. Both supplied every price a mandatory bid required. In two cases involving a purchase ceiling, the revised responses asked separately about expected purchases and firm commitments.
+
+The review found no material loss of prior decision quality. The baseline already caught the main negotiating risk. In my experience, protecting the original scope gives the seller a stronger negotiating position. That’s why I made the check explicit. The comparison didn’t measure seller margin or changes in order size.
+
+### What would change my assessment
+
+On a live proposal, did the review catch a concession the seller would otherwise have made? What did the buyer order? Revisit the change if it adds delay without changing decisions or causes sellers to omit options the buyer needs.
 
 ## Calibration Observation 001
 
