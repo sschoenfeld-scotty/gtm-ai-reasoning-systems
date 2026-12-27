@@ -1,12 +1,12 @@
-# GTM Diagnostic Framework v9 Public Architecture
+# GTM Diagnostic Framework v9.1 Public Architecture
 
 *Public architecture specification for a private GTM diagnostic system*
 
-> Current canonical GTM architecture | Field-test | September 2026
+> Current release v9.1 | In field testing | Updated December 27, 2026
 
 ## Status and Scope
 
-GTM Diagnostic Framework v9 is the current canonical version of a private commercial framework for diagnosing GTM systems before leadership scales people, process, capital, technology, or AI.
+GTM Diagnostic Framework v9.1 is the current release of the private framework. It helps leaders diagnose commercial constraints before they commit resources.
 
 This document is a **public abstraction** of that framework.
 
@@ -14,7 +14,7 @@ It does not publish the complete private blueprint, diagnostic question library,
 
 GTM v8 remains preserved as the historical prior version.
 
-Canonical does not mean formally validated. v9 is the active field-test architecture and remains subject to evidence, calibration, and future version discipline.
+The v9 architecture remains in field testing. Its effectiveness has yet to be formally validated.
 
 ## Operating Thesis
 
@@ -369,9 +369,9 @@ The framework also separates observed behavior from explanations of motive. When
 
 v9 also separates commercial variables that are often collapsed together.
 
-Price, duration, total contract value, renewal economics, and buyer optionality can interact without being the same problem.
+Price, duration, total contract value, renewal economics and buyer flexibility can each affect the negotiation. Volume can change the economics of an offer even when the product and contract term stay the same.
 
-The framework does not prescribe negotiation tactics or contract structures publicly. It makes the diagnostic distinction visible so leadership does not assume another price concession solves a duration, risk, or optionality problem.
+The [December 2026 refinement](gtm-calibration-log.md#canonical-refinement-015) brings the seller’s proposal into that analysis. A request for a price at a given quantity tells the seller what to price. It leaves open how much the buyer will purchase. A seller can also introduce a smaller buying option before procurement has asked for one.
 
 ## Manager Inspection Evolves With the Diagnosis
 
@@ -536,7 +536,7 @@ It is not intended to make the commercial methodology fully replicable.
 
 ## Current Evidence and Limits
 
-GTM Diagnostic Framework v9 is the current canonical **field-test architecture**.
+GTM Diagnostic Framework v9.1 is the current release in field testing.
 
 It is grounded in direct GTM operating experience, framework development, live engagement calibration, a full Full Stack v5 review, and a separate self-audit.
 
